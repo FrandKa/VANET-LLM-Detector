@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  f2md:
+    image: josephkamel/f2md:1.0
+    container_name: f2md_simulation
+    volumes:
+      - /Users/frandka/program/school/CSIETPP/program/F2MD:/workspace
+    environment:
+      - PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/path/to/omnetpp/bin:/path/to/sumo/bin
+    command: /bin/bash
+
